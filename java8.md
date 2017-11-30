@@ -14,3 +14,13 @@
 <br><http://javatechnology.net/tool/eclipse-kepler-java8/>
 <br><http://badbivouac.blog.fc2.com/blog-entry-4.html>
 
+
+# Gitの簡単な操作説明
+<http://oliver-it.blog.jp/archives/3673537.html#g>
+
+
+# Gitのパスワード入力を省略する（一回入力すると、指定時間キャッシュされ入力不要となる）
+<br>.git\configへ追記する
+<br>[credential]
+<br>	helper = cache --timeout 30000
+
