@@ -21,7 +21,7 @@
 ***
 trelloのPower-Upで使えるバーンダウンチャートは次の通り
 <br>Burndown
-<br>Corrello Agile Dashboards
+<br>Corrello Agile Dashboards　→有料
 <br>Screenful
 
 
