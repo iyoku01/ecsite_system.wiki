@@ -4,6 +4,11 @@
 ### サルでもわかるGit入門
 <https://www.backlog.jp/git-guide/>
 
+### コミットメッセージの書式
+<br>1行目 : コミットでの変更内容の要約
+<br>2行目 : 空行
+<br>3行目以降 : 変更した理由
+
 ### Gitのパスワード入力を省略する（一回入力すると、指定時間キャッシュされ入力不要となる）
 <br>.git\configへ追記する
 <br>[credential]
@@ -11,3 +16,4 @@
 
 ### Gitの作成者/コミッターのデフォルト値を変更
 <br><https://qiita.com/astrsk_nakata/items/44a791faf48333f1eb2b>
+
