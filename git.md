@@ -12,6 +12,9 @@
 ### 課題管理機能Issues（イシュー）
 <br><https://seleck.cc/647>
 
+### カンバン式のタスク管理を可能にする機能『projects』
+<https://qiita.com/Yamotty/items/95bcd4743ab10da89db5>
+
 ### Gitのパスワード入力を省略する（一回入力すると、指定時間キャッシュされ入力不要となる）
 <br>.git\configへ追記する
 <br>[credential]
