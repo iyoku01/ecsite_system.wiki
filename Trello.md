@@ -17,3 +17,12 @@
 
 <br>ガントチャート
 <https://elegantt.com/>
+
+***
+trelloのPower-Upで使えるバーンダウンチャートは次の通り
+Burndown
+Corrello Agile Dashboards
+Screenful
+
+
+
