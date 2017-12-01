@@ -20,9 +20,9 @@
 
 ***
 trelloのPower-Upで使えるバーンダウンチャートは次の通り
-<br>Burndown
-<br>Corrello Agile Dashboards　→有料
-<br>Screenful
+<br>Burndown　→イマイチ
+<br>Corrello Agile Dashboards　→最初の14日のみ無料　使いやすい
+<br>Screenful　→グラフィカル
 
 
 
