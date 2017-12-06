@@ -1,5 +1,6 @@
 ### Gitの操作説明
-<http://oliver-it.blog.jp/archives/3673537.html#g>
+最初のインポート<http://oliver-it.blog.jp/archives/3673537.html#g>
+<br>GUI操作<https://qiita.com/t-mito/items/977013ca3c30db7450ec>
 
 ### サルでもわかるGit入門
 <https://www.backlog.jp/git-guide/>
