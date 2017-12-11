@@ -9,6 +9,7 @@
 1行目 : コミットでの変更内容の要約
 <br>2行目 : 空行
 <br>3行目以降 : 変更した理由
+<br><https://qiita.com/itosho/items/9565c6ad2ffc24c09364>
 
 ### 課題管理機能Issues（イシュー）
 <https://seleck.cc/647>
