@@ -3,3 +3,6 @@
 
 ### 【chrome拡張】Auto Copy
 <https://chrome.google.com/webstore/detail/auto-copy/bijpdibkloghppkbmhcklkogpjaenfkg?utm_source=chrome-app-launcher-info-dialog>
+
+### DB操作GUIツール
+<https://forest.watch.impress.co.jp/library/software/heidisql/>
