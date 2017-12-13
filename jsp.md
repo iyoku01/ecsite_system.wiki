@@ -7,3 +7,7 @@
 
 ### Java JSPのヘッダ部分などを共通化して再利用
 <https://qiita.com/tool-taro/items/e1c1486cba0ed5be77ea>
+
+### スライドショー（bxSlider）
+<http://makasete-web.net/bxslider>
+<br><http://fukafuka295.jp/hp/hp_no3.html>
