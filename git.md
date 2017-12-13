@@ -1,4 +1,6 @@
-### Gitのイメージ図
+### Gitの概要説明
+* [サルでもわかるGit入門](https://www.backlog.jp/git-guide/)
+
 * リモートリポジトリ ←→　ローカルリポジトリ
 
 ![](https://wagby.com/tutorial7/images/100/teamdev-git-run1.png)
@@ -7,12 +9,12 @@
 
 ![](https://www.backlog.jp/git-guide/img/post/intro/capture_intro1_4_1.png)
 
-### Gitの操作説明
-最初のインポート<http://oliver-it.blog.jp/archives/3673537.html#g>
-<br>GUI操作<https://qiita.com/t-mito/items/977013ca3c30db7450ec>
 
-### サルでもわかるGit入門
-<https://www.backlog.jp/git-guide/>
+### Gitの操作説明
+* [EclipseとGitHubを結びつける（初めてのプッシュまで）　※最初のインポート操作](http://oliver-it.blog.jp/archives/3673537.html#g)
+* [EGit逆引きリファレンス（ブランチ操作関連）　※GUI操作](https://qiita.com/t-mito/items/977013ca3c30db7450ec)
+* [Git 初心者による EGit 入門　※図が多い](http://www.casleyconsulting.co.jp/blog-engineer/git/git-%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AB%E3%82%88%E3%82%8B-egit-%E5%85%A5%E9%96%80%E4%B8%8B%E6%9B%B8%E3%81%8D%E4%B8%AD/)
+
 
 ### コミットメッセージの書式
 1行目 : コミットでの変更内容の要約
