@@ -6,3 +6,6 @@
 
 ### DB操作GUIツール
 <https://forest.watch.impress.co.jp/library/software/heidisql/>
+
+### 画像サイズ変更
+[RalphaMini](https://camera10.me/blog/ralphamini)
