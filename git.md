@@ -1,3 +1,12 @@
+### Gitのイメージ図
+* リモートリポジトリ ←→　ローカルリポジトリ
+
+![](https://wagby.com/tutorial7/images/100/teamdev-git-run1.png)
+
+* ローカルリポジトリ ←→　ローカルの作業フォルダ（ワークツリー）
+
+![](https://www.backlog.jp/git-guide/img/post/intro/capture_intro1_4_1.png)
+
 ### Gitの操作説明
 最初のインポート<http://oliver-it.blog.jp/archives/3673537.html#g>
 <br>GUI操作<https://qiita.com/t-mito/items/977013ca3c30db7450ec>
