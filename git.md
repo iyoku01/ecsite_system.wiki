@@ -16,11 +16,10 @@
 * [Git 初心者による EGit 入門　※図が多い](http://www.casleyconsulting.co.jp/blog-engineer/git/git-%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AB%E3%82%88%E3%82%8B-egit-%E5%85%A5%E9%96%80%E4%B8%8B%E6%9B%B8%E3%81%8D%E4%B8%AD/)
 
 
-### コミットメッセージの書式
-1行目 : コミットでの変更内容の要約
-<br>2行目 : 空行
-<br>3行目以降 : 変更した理由
-<br><https://qiita.com/itosho/items/9565c6ad2ffc24c09364>
+### [Gitのコミットメッセージの書き方](https://qiita.com/itosho/items/9565c6ad2ffc24c09364)
+記入例）
+<br>[fix]refs #110 削除フラグが更新されない不具合の修正
+<br><br>更新SQLの対象カラムに削除フラグが含まれていなかったため追加しました。
 
 ### 課題管理機能Issues（イシュー）
 <https://seleck.cc/647>
