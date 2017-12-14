@@ -21,11 +21,9 @@
 <br>[fix]refs #110 削除フラグが更新されない不具合の修正
 <br><br>更新SQLの対象カラムに削除フラグが含まれていなかったため追加しました。
 
-### 課題管理機能Issues（イシュー）
-<https://seleck.cc/647>
 
-### カンバン式のタスク管理を可能にする機能『projects』
-<https://qiita.com/Yamotty/items/95bcd4743ab10da89db5>
+***
+## 環境設定
 
 ### Gitのパスワード入力を省略する（一回入力すると、指定時間キャッシュされ入力不要となる）
 .git\configへ追記する
@@ -37,4 +35,14 @@
 
 ### 競合を解消する
 <http://tech.pjin.jp/blog/2015/09/06/git-on-eclipse-5-resolve-confliction/>
+
+
+***
+## その多機能
+
+### 課題管理機能Issues（イシュー）
+<https://seleck.cc/647>
+
+### カンバン式のタスク管理を可能にする機能『projects』
+<https://qiita.com/Yamotty/items/95bcd4743ab10da89db5>
 
