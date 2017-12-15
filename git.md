@@ -21,20 +21,23 @@
 <br>[fix]refs #110 削除フラグが更新されない不具合の修正
 <br><br>更新SQLの対象カラムに削除フラグが含まれていなかったため追加しました。
 
+### 競合を解消する
+<http://tech.pjin.jp/blog/2015/09/06/git-on-eclipse-5-resolve-confliction/>
+
 
 ***
 ## 環境設定
+Eclipse→[F10]環境設定
+<br>チーム>Git>構成>ユーザー設定>エントリーの追加
 
 ### Gitのパスワード入力を省略する（一回入力すると、指定時間キャッシュされ入力不要となる）
-.git\configへ追記する
-<br>[credential]
-<br>	helper = cache --timeout 30000
+キー=credential.helper、値=cache --timeout 30000
 
 ### Gitの作成者/コミッターのデフォルト値を変更
-<https://qiita.com/astrsk_nakata/items/44a791faf48333f1eb2b>
+キー=user.email、値=名前@gmail.com
+<br>キー=user.name、値=名前
 
-### 競合を解消する
-<http://tech.pjin.jp/blog/2015/09/06/git-on-eclipse-5-resolve-confliction/>
+<https://qiita.com/astrsk_nakata/items/44a791faf48333f1eb2b>
 
 
 ***
