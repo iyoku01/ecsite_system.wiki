@@ -13,4 +13,5 @@
 <br><http://fukafuka295.jp/hp/hp_no3.html>
 
 ### アコーディオン
-<https://qiita.com/takanorip/items/217f9c29715825de0fdc>
+CSSのみ <https://qiita.com/takanorip/items/217f9c29715825de0fdc>
+<br>JQuery <https://www.markernet.co.jp/blog/blog/2014/11/05/post-3393/>
