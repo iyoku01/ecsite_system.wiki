@@ -11,6 +11,7 @@
 ### スライドショー（bxSlider）
 <http://makasete-web.net/bxslider>
 <br><http://fukafuka295.jp/hp/hp_no3.html>
+<br>[『bxSlider』で画像の左右に矢印のようなアイコンを表示させる時の注意点](http://webseophpdtp.hatenablog.com/entry/2015/03/04/110037)
 
 ### アコーディオン
 CSSのみ <https://qiita.com/takanorip/items/217f9c29715825de0fdc>
