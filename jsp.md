@@ -18,4 +18,5 @@ CSSのみ <https://qiita.com/takanorip/items/217f9c29715825de0fdc>
 <br>JQuery <https://www.markernet.co.jp/blog/blog/2014/11/05/post-3393/>
 
 ### 入力チェック
-<https://qiita.com/ka215/items/795a179041c705bef03b>
+<http://html5.cyberlab.info/elements/forms/input-pattern.html>
+<br><https://qiita.com/ka215/items/795a179041c705bef03b>
